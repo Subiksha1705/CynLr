@@ -1,0 +1,21 @@
+# CMake build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries
+cynlr_pipeline
+cynlr_tests
+*.exe
+*.out
+*.o
+*.obj
+*.d
+
+# macOS
+.DS_Store
+
+# Temporary test files
+/tmp/cynlr_test_input*.csv

@@ -1,4 +1,0 @@
-/Users/subiksharamesh/cynlr/build/CMakeFiles/cynlr_pipeline.dir
-/Users/subiksharamesh/cynlr/build/CMakeFiles/cynlr_tests.dir
-/Users/subiksharamesh/cynlr/build/CMakeFiles/edit_cache.dir
-/Users/subiksharamesh/cynlr/build/CMakeFiles/rebuild_cache.dir
